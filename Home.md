@@ -1,6 +1,6 @@
 Welcome to the uncommon-hackathon **Park-A-Lot** project wiki!
 
-This idea is most easily summarized as "the Uber of parking lots". We plan to facilitate a crowd-sourced parking system whereby users are immediately notified of parking lots closeby, their status and pricing. It can be applied to different **scenarios **and brings together **multiple stakeholder**s.
+This idea is most easily summarized as "the Uber of parking lots". We plan to facilitate a crowd-sourced parking system whereby users are immediately notified of parking lots closeby, their status and pricing. It can be applied to different **scenarios** and brings together **multiple stakeholder**s.
 
 User flow chart:
 
