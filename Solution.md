@@ -4,11 +4,9 @@
 
 # revenue model
 * different prices for different spots
-** based on historical availability (not current)
-** based on safety rating
+based on historical availability (not current) and based on safety rating
 * transparent pricing up front: spot x for y time costs z USD
-** if you return too late: 1) option to extend at an increased rate 2) if no response -> fine which scales supralinear (e.g. exponentially) with time 
-** if you return more early: reduced rate refund for the time left in your slot
+if you return _too late_: 1) option to extend at an increased rate 2) if no response -> fine which scales supralinear (e.g. exponentially) with time. if you return _more early_: reduced rate refund for the time left in your slot
 * income from city for access to anonymized parking data
 ** based on pay per 'snapshot' or a continuous subscription
 * income from towing agency for directly linking to clients
